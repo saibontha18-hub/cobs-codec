@@ -1,0 +1,5 @@
+*.o
+*.a
+tests/test_cobs
+tests/test_cobs_asan
+tests/fuzz_cobs
